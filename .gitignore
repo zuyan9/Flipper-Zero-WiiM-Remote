@@ -1,0 +1,5 @@
+dist/
+build/
+.vscode/
+.clang-format
+.DS_Store
